@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>ÉpiDémoStat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a1e16">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="icone.png">
+  <!-- Aperçu du lien sur WhatsApp : remplacez partage.jpg par l'adresse complète, par exemple
+       https://votre-nom.github.io/epidemostat/partage.jpg -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="ÉpiDémoStat">
+  <meta property="og:description" content="Biostatistique, épidémiologie et démographie : testez-vous avant le contrôle et l’examen. ISPITS de Fès.">
+  <meta property="og:image" content="https://moukoutaya.github.io/epidemostat/partage.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-guide="aucun">
+  <canvas id="monde" aria-hidden="true"></canvas>
+  <div id="vignette" aria-hidden="true"></div>
+  <header>
+    <span class="marque"><img id="logo-app" alt="" width="32" height="32"><b id="nom-app">ÉpiDémoStat</b></span>
+    <span class="outils">
+      <button type="button" id="btn-voix" aria-label="Voix de Moukoutaya" title="Voix de Moukoutaya"></button>
+      <button type="button" id="btn-musique" aria-label="Musique et ambiance" title="Musique et ambiance"></button>
+      <button type="button" id="btn-effets" aria-label="Effets sonores" title="Effets sonores"></button>
+    </span>
+  </header>
+  <div id="etiquettes"></div>
+  <div id="guide" aria-hidden="true"><canvas id="guide-toile"></canvas></div>
+  <p id="soustitre" role="status" aria-live="polite"></p>
+  <main id="ui"><noscript><section class="feuille">Activez JavaScript pour jouer.</section></noscript></main>
+  <div id="eclat" aria-hidden="true"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="data/etudiants.js"></script>
+  <script src="data/controle.js"></script>
+  <script src="data/cours.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
