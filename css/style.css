@@ -20,6 +20,14 @@ header{position:fixed;z-index:4;top:0;left:0;right:0;display:flex;justify-conten
 .marque b{font-weight:400}
 .marque{display:flex;gap:9px;align-items:center;font-size:1.25rem;text-shadow:0 1px 8px rgba(0,0,0,.7)}
 .outils{display:flex;gap:8px}
+/* bouton Retour : à gauche de la barre, sur tous les écrans qui ont un écran précédent */
+.gauche{display:flex;align-items:center;gap:10px;min-width:0}
+#btn-retour{pointer-events:auto;position:relative;flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:40px;min-width:40px;padding:0 14px 0 10px;border-radius:20px;border:1px solid var(--filet);background:var(--verre);color:var(--laiton-clair);font:inherit;font-size:.92rem;font-weight:700;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#btn-retour[hidden]{display:none}
+#btn-retour .fleche{display:grid;place-items:center;width:20px;height:20px}
+#btn-retour:hover{background:rgba(24,60,46,.82)}
+#btn-retour:focus-visible{outline:2px solid var(--laiton-clair);outline-offset:2px}
+@media (max-width:560px){#btn-retour{width:40px;padding:0}#btn-retour .mot{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.gauche{gap:8px}}
 .outils button{pointer-events:auto;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--filet);background:var(--verre);color:var(--laiton-clair);cursor:pointer}
 .outils button[aria-pressed="false"]{color:#6f8a7a;background:rgba(12,36,27,.6)}
 .outils button[aria-pressed="false"]::after{content:"";position:absolute;width:24px;height:1.5px;background:currentColor;transform:rotate(-45deg)}
