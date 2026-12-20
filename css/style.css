@@ -590,6 +590,19 @@ a.btn{text-align:center;text-decoration:none}
 .td-page .etiquette-mode{flex:0 1 auto;max-width:100%;white-space:normal;text-align:left;border-radius:14px}
 .visionneuse .tete-voie h2{margin:0;flex:1 1 auto}
 .td-diapos .btn small{display:block;margin-top:2px;font-size:.8rem;font-weight:600;opacity:.8}
+.td-qcm li.bonne{color:#0b5c33;font-weight:800}
+.td-qcm li.bonne::marker{color:#0b5c33}
+.bonne-mot{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.td-qcm li.bonne::after{content:" ✓";color:#0d7a43}
+.td-expl,.td-rep{margin:6px 0 0;padding:6px 11px;border-left:3px solid #0d7a43;background:#e6f5ec;color:#0b5c33;border-radius:0 6px 6px 0}
+.td-qcm-corrige{padding-bottom:4px}
+.td-rep{margin-bottom:12px}
+.td-rep p{margin:5px 0}
+.td-rep b,.td-expl b{color:#08472a}
+.td-grille td.rep{background:#e6f5ec;color:#0b5c33}
+.td-grille td.rep b{color:#08472a}
+.td-grille.large{font-size:.84rem}
+.td-grille.large th,.td-grille.large td{padding:4px 6px}
 
 /* ---------- la recherche de notes : des films entre les poses ---------- */
 .cine-cadre{position:relative}
