@@ -87,7 +87,7 @@
     Lt(false); const vs = niveaux.filter(n => !In || n.id === In), refaire = () => { dernier = f ? Math.round(f.scrollTop / f.clientHeight) : 0; };
     const portes = () => x("div", { class: "eds-portes" + (In ? " seule" : "") }, vs.map(n => x("button", { type: "button", class: "eds-porte", "data-v": n.id, onclick: () => { ke("voile"); dernier = 0; window.EDS_VAGUE(() => choisir(n.id)); } }, x("b", {}, In ? `Embarquer en ${n.id}` : `Voie ${n.id}`), x("small", {}, n.resume), x("i", { "aria-hidden": "true" }, "→"))));
     const liens = () => x("div", { class: "eds-liens" }, In ? ce("L’autre voie", () => { dernier = 0; window.EDS_VAGUE(autre); }, "lien") : null, ce("Espace enseignante", espace, "lien"));
-    const parle = [["Bonjour !", "bienvenue", "rire", 3], ["Un conseil ?", null, "explique", 6], ["Faites-moi rire", "chatouille", "rire", 3]]; let anec = 0;
+    const parle = [["Bonjour !", "bienvenue", "rire", 3], ["Un conseil ?", null, "explique", 6]]; let anec = 0;
     const puces = x("div", { class: "eds-parle", role: "group", "aria-label": "Parler à Moukoutaya" }, parle.map(([t, v, ge, d]) => x("button", { type: "button", class: "eds-puce", onclick: () => { ke("clic"); Rt.geste(ge, d); if (ge === "rire") Rt.humeur("joie", 3); E.st(v || "anecdote" + (1 + anec++ % 5)); } }, t)));
     const aller = i => f.scrollTo({ top: i * f.clientHeight, behavior: calme ? "auto" : "smooth" });
     const secs = SCENES.map((s, i) => x("section", { class: `eds-sc eds-sc${i}`, "aria-label": s.nom }, i === 0
