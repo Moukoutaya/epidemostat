@@ -416,7 +416,7 @@
 
   /* ---------- entrée dans le menu de la voie ---------- */
   window.EDS_PLUS = {
-    ouvrir: experience,
+    ouvrir: experience, entrainer: question, nom: k => G[k].nom,
     pont(v) {
       if (!LABO[v]) return null; const r = () => Rt.hub(v), nb = BADGES(v).filter(b => M.badges[`${v}:${b.id}`]).length, tot = BADGES(v).length;
       const t = (cl, sig, nom, sous, go) => x("button", { type: "button", class: "eds-carte " + cl, onclick: () => { ke("voile"); (window.EDS_VAGUE || (s => s()))(() => go(v, r)); } }, x("span", { class: "eds-sig", "aria-hidden": "true" }, sig), x("b", {}, nom), x("small", {}, sous));
