@@ -111,8 +111,8 @@ window.BANQUE = {
         {
           id: "s5-desc", nom: "Statistique descriptive", ile: "barres", fruit: "🍓",
           questions: [
-            { id: "S5-DES-01", type: "num", q: "Calculez la variance (division par n) de la série : 2, 4, 6, 8.", reponse: 5, tolerance: 0.01,
-              explication: "Moyenne = 5. Somme des carrés des écarts = 9 + 1 + 1 + 9 = 20, puis 20 ÷ 4 = 5." },
+            { id: "S5-DES-01", type: "num", q: "Calculez la variance de la série : 2, 4, 6, 8, 10.", reponse: 10, tolerance: 0.01,
+              explication: "Moyenne = 6. Somme des carrés des écarts = 16 + 4 + 0 + 4 + 16 = 40, puis 40 ÷ (5 − 1) = 10." },
             { id: "S5-DES-02", type: "qcm", q: "Le coefficient de variation sert surtout à :",
               options: ["*Comparer la dispersion de séries d'unités ou d'ordres de grandeur différents", "Mesurer le lien entre deux variables", "Tester une hypothèse", "Calculer la médiane d'une série"],
               explication: "CV = écart-type ÷ moyenne : il est sans unité." },

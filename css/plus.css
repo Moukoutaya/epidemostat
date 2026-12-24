@@ -1,0 +1,89 @@
+.eds-pont{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0 16px}
+.eds-carte{position:relative;overflow:hidden;display:grid;align-content:end;gap:2px;min-height:92px;padding:12px 13px;text-align:left;color:var(--ivoire);font:inherit;background:var(--creux);border:1px solid var(--filet);border-radius:14px;cursor:pointer;transition:border-color .2s,transform .2s}
+.eds-carte:hover{border-color:var(--laiton);transform:translateY(-2px)}
+.eds-carte b{position:relative;font-size:1rem;line-height:1.2}
+.eds-carte small{position:relative;color:var(--embrun);font-size:.82rem;line-height:1.3}
+.eds-sig{position:absolute;right:8px;top:-4px;font:400 3.1rem/1.15 Marcellus,Georgia,serif;color:var(--laiton);opacity:.38;pointer-events:none}
+.eds-carte.grande{grid-column:1/-1;min-height:104px;background:var(--bouton);border-color:var(--bouton-bord);color:var(--bouton-encre)}
+.eds-carte.grande b{font-size:1.22rem;font-weight:800}
+.eds-carte.grande small{color:inherit;font-size:.92rem;font-weight:600}
+.eds-carte.grande .eds-sig{font-size:5.4rem;top:-12px;right:16px;color:inherit;opacity:.24}
+.eds-liste{display:grid;gap:8px}
+.eds-liste .voyage{margin:0}
+.eds-sigle{font:700 .84rem/1 Manrope,system-ui,sans-serif}
+.eds-exp h3,.hub h3{margin:16px 0 6px;font-size:1.02rem}
+.eds-toile{display:block;width:100%;border-radius:12px;background:rgba(0,0,0,.24)}
+.eds-toile:focus-visible,.eds-carte:focus-visible,.eds-notion:focus-visible,.eds-puce:focus-visible,.eds-pas button:focus-visible,.eds-pts button:focus-visible{outline:3px solid var(--laiton-clair);outline-offset:2px}
+.eds-cols{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.eds-mesures{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:7px;margin:10px 0}
+.eds-mesures>div{background:var(--creux);border-radius:10px;padding:7px 10px}
+.eds-mesures dt{font-size:.76rem;line-height:1.25;color:var(--embrun)}
+.eds-mesures dd{margin:2px 0 0;font-size:1.06rem;font-weight:800;font-variant-numeric:tabular-nums}
+.eds-regle{display:block;margin:10px 0 0;font-size:.92rem}
+.eds-regle span{display:flex;justify-content:space-between;gap:12px}
+.eds-regle output{font-weight:800;color:var(--laiton-clair);white-space:nowrap}
+.eds-regle input{width:100%;height:32px;margin:0;accent-color:var(--laiton);cursor:pointer}
+.eds-rangee{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.eds-rangee .btn{flex:1 1 150px;width:auto;margin:0;padding:10px 14px;font-size:.95rem;white-space:normal}
+.eds-choix{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin-top:10px;font-size:.92rem}
+.eds-puce{padding:8px 14px;border-radius:99px;border:1px solid var(--filet);background:var(--creux);color:var(--ivoire);font:600 .9rem/1 Manrope,system-ui,sans-serif;cursor:pointer}
+.eds-puce[aria-pressed=true]{background:var(--laiton);color:var(--bouton-encre)}
+.eds-lecture{background:var(--creux);border-radius:12px;padding:11px 14px}
+.eds-lecture h3{margin-top:0}
+.eds-lecture p{margin:0;line-height:1.45}
+.eds-exp .eds-lecture+h3{margin-top:14px}
+.eds-missions{list-style:none;counter-reset:m;margin:0;padding:0;display:grid;gap:7px;font-size:.95rem;line-height:1.4}
+.eds-missions li{counter-increment:m;position:relative;padding:9px 12px 9px 44px;border:1px solid var(--filet);border-radius:12px}
+.eds-missions li::before{content:counter(m);position:absolute;left:10px;top:8px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--embrun);font-size:.82rem;font-weight:800}
+.eds-missions li.ok{border-color:var(--jade)}
+.eds-missions li.ok::before{content:"✓";background:var(--jade);border-color:var(--jade);color:#06251a}
+.eds-missions em{display:block;font-style:normal;font-weight:700;color:var(--jade);font-size:.85rem}
+.eds-khi td{text-align:center;vertical-align:top}
+.eds-khi td small{display:block;font-size:.76rem;line-height:1.35;white-space:nowrap}
+.eds-khi td.bas{box-shadow:inset 0 0 0 2px var(--vermeil)}
+.eds-pas{display:flex;align-items:center;justify-content:center;gap:7px;font-size:1.15rem}
+.eds-pas b{min-width:1.9em}
+.eds-pas button{width:34px;height:34px;border-radius:50%;border:1px solid var(--filet);background:var(--creux);color:inherit;font:700 1.1rem/1 Manrope,system-ui,sans-serif;cursor:pointer;touch-action:manipulation}
+.eds-notions{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:7px}
+.eds-notion{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:11px 13px;text-align:left;font:600 .95rem/1.25 Manrope,system-ui,sans-serif;color:var(--ivoire);background:var(--creux);border:1px solid var(--filet);border-radius:11px;cursor:pointer}
+.eds-notion:hover{border-color:var(--laiton)}
+.eds-niv{display:inline-flex;gap:3px;flex:none}
+.eds-niv i{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--embrun)}
+.eds-niv i.ok{background:var(--jade);border-color:var(--jade)}
+.eds-q .tete-question{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.eds-q .enonce{font-size:1.08rem;line-height:1.5}
+.eds-saisie{display:flex;align-items:center;gap:10px;margin-top:12px}
+.eds-saisie .champ{flex:1;min-width:0}
+.eds-saisie span{font-weight:700;color:var(--embrun)}
+.eds-etapes{margin:8px 0 0;padding-left:1.3em;line-height:1.5;overflow-wrap:anywhere}
+.eds-etapes li{margin:3px 0}
+.eds-chrono{font-size:1.2rem;font-variant-numeric:tabular-nums}
+.eds-chrono.court{color:var(--vermeil)}
+.eds-pts{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 12px}
+.eds-pts button{width:32px;height:32px;border-radius:9px;border:1px solid var(--filet);background:none;color:var(--ivoire);font:700 .85rem/1 Manrope,system-ui,sans-serif;cursor:pointer}
+.eds-pts button.ok{background:var(--creux);border-color:var(--jade);color:var(--jade)}
+.eds-pts button.ici{background:var(--laiton);color:var(--bouton-encre);border-color:var(--laiton)}
+.eds-histo,.eds-bilan,.eds-rates,.eds-album{list-style:none;margin:0;padding:0}
+.eds-histo li,.eds-bilan li{display:flex;align-items:center;gap:12px;padding:7px 2px;border-bottom:1px solid var(--filet)}
+.eds-histo li{justify-content:space-between}
+.eds-bilan li span:first-child{flex:1}
+.eds-bilan small{color:var(--embrun)}
+.eds-rates li{padding:8px 0;border-bottom:1px solid var(--filet);line-height:1.4}
+.eds-rates b{display:block;color:var(--jade)}
+.eds-album{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:12px}
+.eds-medaille{display:grid;justify-items:center;align-content:start;gap:4px;text-align:center;line-height:1.25;font-size:.92rem}
+.eds-medaille small{color:var(--embrun);font-size:.78rem}
+.eds-rond{width:72px;height:72px;display:grid;place-items:center;border-radius:50%;border:2px dashed var(--filet);color:var(--embrun);font:400 1.35rem/1 Marcellus,Georgia,serif}
+.eds-medaille.ok .eds-rond{border:3px solid var(--bouton-bord);background:var(--bouton);color:var(--bouton-encre);box-shadow:0 0 0 4px rgba(var(--laiton-rgb),.25)}
+.eds-copie summary::before{font-weight:800;margin-right:.4em}
+.eds-copie.ok summary::before{content:"✓";color:var(--jade)}
+.eds-copie.non summary::before{content:"✗";color:var(--vermeil)}
+@media (min-width:900px){.eds-cols{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px}.feuille.plein:has(.eds-exp){font-size:1rem}}
+@media (max-width:480px){.eds-mesures{grid-template-columns:repeat(2,minmax(0,1fr))}.eds-khi td,.eds-khi th{padding:6px 4px;font-size:.88rem}.eds-khi td small{white-space:normal}.eds-pas{gap:3px}.tete-voie .etiquette-mode{white-space:normal}}
+@media (prefers-reduced-motion:reduce){.eds-carte{transition:none}.eds-carte:hover{transform:none}}
+
+.eds-q [hidden]{display:none!important}
+.eds-cap{margin:4px 0 10px!important;padding:9px 13px;border-left:3px solid var(--laiton);background:var(--creux);border-radius:0 10px 10px 0;font-size:.95rem;line-height:1.4}
+@media (min-width:900px){.eds-cap{display:none}}
+@media (max-width:480px){.hub .tete-voie .etiquette-mode{white-space:normal!important;max-width:100%;box-sizing:border-box}.eds-carte:not(.grande) .eds-sig{font-size:2.3rem;opacity:.28}.eds-carte:not(.grande){padding-top:26px}}
+@media (max-width:480px){.eds-khi td,.eds-khi th{padding:5px 2px;font-size:.8rem}.eds-khi td small{font-size:.68rem}.eds-pas button{width:28px;height:32px}.eds-pas b{min-width:1.4em}}
